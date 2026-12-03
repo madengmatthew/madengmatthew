@@ -1,4 +1,4 @@
-<h1>Hi, I'm Jiale Li <sub>李家乐</sub></h1>
+<h1>Hi, I'm Jiale Li </h1>
 
 **Data Science undergraduate · CUHK-Shenzhen**
 
